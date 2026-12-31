@@ -69,3 +69,11 @@ Testing/
 
 # 학습 자료 (로컬 전용, 업로드 안 함)
 study_materials/
+
+# macOS
+.DS_Store
+*.dSYM/
+
+# 에디터 설정
+.vscode/
+.idea/
